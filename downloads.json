@@ -1,7 +1,24 @@
 {
-  "paused": true,
-  "version": "paused",
+  "version": "v6.108.9e1418",
   "channel": "consumer",
-  "message": "Downloads are temporarily paused while we finish a playout cue-point update.",
-  "assets": {}
+  "released": "2027-01-01",
+  "notes_url": "https://github.com/RadioOS-Software/radioos-releases/blob/main/CUSTOMER_HANDOVER_9e1418.md",
+  "checksums_url": "https://github.com/RadioOS-Software/radioos-releases/blob/main/SHA256SUMS",
+  "assets": {
+    "linux": {
+      "file": "RadioOS-6.108.9e1418-linux.zip",
+      "sha256": "bde319938a99b9398d5b957ef97429c24495bba9593b461dfc676d291635c94e",
+      "url": "https://github.com/RadioOS-Software/radioos-releases/releases/download/v6.108.9e1418/RadioOS-6.108.9e1418-linux.zip"
+    },
+    "windows": {
+      "file": "RadioOS-6.108.9e1418-windows.msi",
+      "sha256": "7ec588e11944ab856d57350a3a716437c75639a80cf9b5190c83b5733291409b",
+      "url": "https://github.com/RadioOS-Software/radioos-releases/releases/download/v6.108.9e1418/RadioOS-6.108.9e1418-windows.msi"
+    },
+    "macos": {
+      "file": "RadioOS-6.108.9e1418-macos.pkg",
+      "sha256": "8a36630f896610e71bda60751d3c23e4b22eeec6768d142e476e74551687d65f",
+      "url": "https://github.com/RadioOS-Software/radioos-releases/releases/download/v6.108.9e1418/RadioOS-6.108.9e1418-macos.pkg"
+    }
+  }
 }
