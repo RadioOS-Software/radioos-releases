@@ -2,7 +2,7 @@
   "version": "v6.108.9e1418",
   "channel": "consumer",
   "released": "2027-01-01",
-  "notes_url": "https://github.com/RadioOS-Software/radioos-releases/blob/main/CUSTOMER_HANDOVER_9e1418.md",
+  "notes_url": "https://github.com/RadioOS-Software/radioos-releases/blob/main/PUBLIC_RELEASE_NOTES_9e1418.md",
   "checksums_url": "https://github.com/RadioOS-Software/radioos-releases/blob/main/SHA256SUMS",
   "assets": {
     "linux": {
