@@ -1,24 +1,24 @@
 {
-  "version": "v6.108.9e1419",
+  "version": "v6.108.9e1420",
   "channel": "consumer",
-  "released": "2027-01-01",
-  "notes_url": "https://github.com/RadioOS-Software/radioos-releases/blob/main/PUBLIC_RELEASE_NOTES_9e1419.md",
+  "released": "2027-01-02",
+  "notes_url": "https://github.com/RadioOS-Software/radioos-releases/blob/main/PUBLIC_RELEASE_NOTES_9e1420.md",
   "checksums_url": "https://github.com/RadioOS-Software/radioos-releases/blob/main/SHA256SUMS",
   "assets": {
     "linux": {
-      "file": "RadioOS-6.108.9e1419-linux.zip",
-      "sha256": "7f963343ba8dc6e10228773451117f47bc83a2747675c24af70db1cea2ff7ac0",
-      "url": "https://github.com/RadioOS-Software/radioos-releases/releases/download/v6.108.9e1419/RadioOS-6.108.9e1419-linux.zip"
+      "file": "RadioOS-6.108.9e1420-linux.zip",
+      "sha256": "2e23a855b150d6bfb3ea526eb32e06389636634873b0317028cd38d1c86522d8",
+      "url": "https://github.com/RadioOS-Software/radioos-releases/releases/download/v6.108.9e1420/RadioOS-6.108.9e1420-linux.zip"
     },
     "windows": {
-      "file": "RadioOS-6.108.9e1419-windows.msi",
-      "sha256": "e5347a6430ce3c88bcb29c8e7d563b940ba31769e297dd5a8f9de95eac968cf6",
-      "url": "https://github.com/RadioOS-Software/radioos-releases/releases/download/v6.108.9e1419/RadioOS-6.108.9e1419-windows.msi"
+      "file": "RadioOS-6.108.9e1420-windows.msi",
+      "sha256": "54fee06e7dd1af470df3f1d5025e0b9e0cffbbbe841753edb3a0597cdf9b6b34",
+      "url": "https://github.com/RadioOS-Software/radioos-releases/releases/download/v6.108.9e1420/RadioOS-6.108.9e1420-windows.msi"
     },
     "macos": {
-      "file": "RadioOS-6.108.9e1419-macos.pkg",
-      "sha256": "dabc601c6ed605cda8dc8a970715f4c3f5fe752d53c6fbaabb8b5a9810bdabab",
-      "url": "https://github.com/RadioOS-Software/radioos-releases/releases/download/v6.108.9e1419/RadioOS-6.108.9e1419-macos.pkg"
+      "file": "RadioOS-6.108.9e1420-macos.pkg",
+      "sha256": "0135b3e358dfb85cd96e2c392e5283b8e74aa6b3ee97778f4eabc641412415b6",
+      "url": "https://github.com/RadioOS-Software/radioos-releases/releases/download/v6.108.9e1420/RadioOS-6.108.9e1420-macos.pkg"
     }
   }
 }
